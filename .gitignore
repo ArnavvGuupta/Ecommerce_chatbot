@@ -1,0 +1,11 @@
+node_modules
+# Environment variables
+server/.env
+.env
+# Node modules
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Logs
+firebase-debug.log
